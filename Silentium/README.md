@@ -81,6 +81,8 @@ This turns up `staging.silentium.htb` — a separate, presumably less-hardened e
 
 ## 2. Initial Foothold — API IDOR → Account Takeover
 
+> **Identity versus permission** — Authentication answers “Who is signed in?” Authorization answers “May this person access this particular record?” An insecure direct object reference (IDOR) is a failure of the second check. A valid sign-in and an authorization failure can occur in the same session. [Source: NIST](https://csrc.nist.gov/glossary/term/authorization)
+
 ### 2.1 Finding the API
 A `dirsearch` scan of the staging host surfaces a REST API mounted at `/api/v1/`, protected by a 401 on most endpoints — but not all of them, and some functionality (like password reset) by definition *has* to be reachable by unauthenticated users.
 

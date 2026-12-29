@@ -94,6 +94,8 @@ The source identifies an OpenSSH authentication flaw as CVE-2026-123158. The scr
 > Subsequent evidence shows the `alpine` account. The CVE identifier has not been independently verified.
 
 ## 3. Container Enumeration
+
+> **Which filesystem is shown?** — A container has its own filesystem view. The same absolute path can refer to different files inside the container and on the host. A screenshot of a file here documents the container’s view unless the notes identify a shared mount. [Source: Docker: containers](https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/)
 **Environment:** an authorized Linux lab terminal. The following commands do not modify system state.
 
 ```bash

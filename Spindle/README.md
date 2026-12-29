@@ -315,6 +315,8 @@ That is a major architectural discovery: the container can reach a service runni
 
 ## 5. Discovering LiteLLM
 
+> **Where does localhost point?** — In a container with its own network namespace, `localhost` refers to that container. A browser on the host has a different loopback interface. That distinction matters when comparing service addresses shown in the browser and in container logs. [Source: Docker: networking](https://docs.docker.com/engine/network/)
+
 ### 5.1 What LiteLLM does
 
 LiteLLM is an LLM proxy and gateway. It provides a common API interface for applications that need to communicate with different language-model providers.

@@ -116,6 +116,8 @@ This is a powerful escalation primitive because **incron watches filesystem even
 
 ## 5. Why incron Matters
 
+> **What starts the job?** — A traditional cron entry specifies a time. An incron entry specifies a filesystem path, an event and a command. A configuration screenshot describes when a job should run; a separate execution record would show whether it actually ran. [Source: incrontab(5)](https://manpages.debian.org/bookworm/incron/incrontab.5.en.html)
+
 The relevant model is:
 
 ```text

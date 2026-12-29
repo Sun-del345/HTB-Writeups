@@ -293,6 +293,8 @@ The walkthrough points out that the resulting token has `SeImpersonatePrivilege`
 
 ## 10. Final escalation — GodPotato to SYSTEM
 
+> **What SYSTEM means** — Windows displays the built-in LocalSystem service account as `NT AUTHORITY\SYSTEM`. Its extensive privileges apply to the local machine. On the network it represents the computer account, so this result alone says nothing about domain administrator membership. [Source: Microsoft: LocalSystem](https://learn.microsoft.com/en-us/windows/win32/services/localsystem-account)
+
 ### 10.1 Conceptual explanation
 
 GodPotato belongs to the “potato” family of Windows local privilege-escalation techniques. At a high level, these techniques use a privileged Windows service and an impersonation-capable communication path to obtain or impersonate a more privileged token.

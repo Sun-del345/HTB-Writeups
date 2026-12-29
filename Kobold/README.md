@@ -64,6 +64,8 @@ root
 
 ## 2. Virtual-Host Discovery
 
+> **Why one IP can show different pages** — Several sites can share one address. The HTTP `Host` header tells the web server which site the browser requested. Different pages in the screenshots can therefore represent different sites on a single server. [Source: MDN: Host](https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Host)
+
 The supplied write-up shows virtual-host fuzzing against:
 
 ```text

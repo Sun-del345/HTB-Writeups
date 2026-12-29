@@ -96,6 +96,8 @@ The supplied evidence also shows a camera-management interface.
 
 ## 4. Credential Evidence
 
+> **What the login screens show** — A login screen identifies the application asking for credentials. A camera dashboard shows what a particular session can see. Neither screenshot alone establishes which operating-system account runs the camera service. [Source: NIST](https://csrc.nist.gov/glossary/term/authorization)
+
 The folder contains evidence of password-hash processing. The screenshot shows three bcrypt hashes being loaded into Hashcat.
 
 ```text

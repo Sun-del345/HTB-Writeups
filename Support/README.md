@@ -13,6 +13,8 @@ nmap -sCV 10.129.64.50
 
 ## Step 2 — SMB Enumeration (using `nxc`, the modern alias for netexec)
 
+> **Shares and directory objects** — A file share organizes files and folders. Active Directory organizes objects such as user accounts, groups and computers. The share listing here and the directory records later in the write-up describe different things, even when the same name appears in both. [Source: Microsoft: Active Directory](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview)
+
 ![Support screenshot](images/02.png)
 
 ```bash

@@ -44,6 +44,8 @@ Two open SMB ports plus a Samba version banner immediately made Samba itself the
 
 ## 2. SMB / RPC Enumeration
 
+> **Samba on Linux** — SMB is the protocol used to share files. Samba is software that implements it on systems including Linux. That explains why a Linux machine can present Windows-style network shares. [Source: Samba](https://www.samba.org/samba/what_is_samba.html)
+
 Queried the server over the MS-SRVSVC interface anonymously to get version/platform info:
 
 ```bash

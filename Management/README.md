@@ -175,6 +175,8 @@ This gives us a direct route into GLPI's backing MySQL database.
 
 ## 6. Extracting the Encrypted LDAP Bind Credential
 
+> **Which account does LDAP identify?** — An LDAP bind identifies a client to a directory service. In application settings, the bind account represents the application when it queries the directory. A person signing in to GLPI has a separate identity, even when both names appear in the same directory. [Source: Microsoft: Active Directory](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview)
+
 Log into MySQL with the harvested GLPI DB creds:
 
 ```bash

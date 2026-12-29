@@ -71,6 +71,8 @@ The NFS service is particularly interesting because it may expose files before a
 
 ## 3. NFS Enumeration
 
+> **Export versus mount** — An export is a directory the NFS server makes available under a set of access rules. A mount is the client’s local view of that directory. The server path and the path shown beside the PDF can therefore differ. [Source: exports(5)](https://man7.org/linux/man-pages/man5/exports.5.html)
+
 The screenshot shows:
 
 ```bash

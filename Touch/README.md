@@ -98,6 +98,8 @@ This surfaced `login` (200) and `api` (403), and further fuzzing / manual guessi
 
 ## 2. Web Enumeration — Nexion DeviceHub (`:8443`)
 
+> **Why the port appears in the URL** — A browser defines an origin by scheme, hostname and port. For HTTPS, `:8443` and the default `:443` are different origins even on the same hostname. The explicit port identifies which web interface the screenshot documents. [Source: MDN: same-origin policy](https://developer.mozilla.org/en-US/docs/Web/Security/Same-origin_policy)
+
 ### 2.1 `/api` — authentication required
 
 ```
